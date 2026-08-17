@@ -137,4 +137,4 @@ client.on('guildMemberAdd', member => {
     welcomeChannel.send({ embeds: [embed] });
 });
 
-client.login(TOKEN);
+client.login(process.env.TOKEN);
